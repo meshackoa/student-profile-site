@@ -1,0 +1,1 @@
+console.log("Student profile site loaded");
